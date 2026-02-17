@@ -1,0 +1,4 @@
+public enum TiposHamburguesa {
+   CLASICA,DOBLE_QUESO,VEGETARIANA,PERSONALIZADA;
+
+}
